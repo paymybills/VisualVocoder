@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# audio + media artifacts
+*.wav
+*.flac
+*.aiff
+*.mp3
+!assets/**/*.wav
+
+.DS_Store
+.vscode/
+.idea/
